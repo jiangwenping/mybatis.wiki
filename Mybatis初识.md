@@ -13,6 +13,6 @@ jdbc包:      执行数据库脚本的工具包
 logging包:   mybatis日志工具包
 mapping包:   sql映射以及参数的映射
 parsing包:   xml节点解析工具类
-### ## ## ## ###           plugin包:    mybatis插件开发扩展类
-### ## ## ## ###           session包:   mysql数据库会话管理(重点)
-### ## ## ## ###           transaction包:处理mysql事务管理的包 
+plugin包:    mybatis插件开发扩展类
+session包:   mysql数据库会话管理(重点)
+transaction包:处理mysql事务管理的包 
