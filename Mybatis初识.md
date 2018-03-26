@@ -1,6 +1,8 @@
 * 一. Mybatis是什么?
    它是一款优秀的持久层框架，它支持定制化 SQL、存储过程以及高级映射。MyBatis 避免了几乎所有的 JDBC 代码和手动设置参数以及获取结果集。MyBatis 可以使用简单的 XML 或注解来配置和映射原生信息，将接口和 Java 的 POJOs(Plain Old Java Objects,普通的 Java对象)映射成数据库中的记录.
 * 二. MyBatis源码结构
+
+***
 annotations包:mybatis为了简化开发,不适用配置文件而开发的一些注解(select insert 等)
 binding包:   只要是mapper接口的封装 绑定,mapper接口的代理对象生成,
 builder包:   接口上注解的解析封装,xml的解析,MappedStatement对象的封装
